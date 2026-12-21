@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cookies.txt
+*token*
+
+# Local research data (never commit raw or identifiable records)
+data/raw/*
+data/cleaned/*
+data/processed/*
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!data/processed/.gitkeep
+
+# Local databases and exports
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.parquet
+*.jsonl
+
+# App/runtime output
+.streamlit/secrets.toml
+.streamlit/cache/
+logs/
+*.log
+.DS_Store
+Thumbs.db
