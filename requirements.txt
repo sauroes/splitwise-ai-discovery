@@ -1,0 +1,20 @@
+# Core project dependencies
+pandas
+requests
+python-dotenv
+pydantic
+beautifulsoup4
+lxml
+
+# Research dashboard
+streamlit
+plotly
+
+# Storage / data validation
+sqlalchemy
+
+# Scraping utilities; use only on permitted public pages
+scrapling[fetchers]
+
+# Testing
+pytest
