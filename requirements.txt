@@ -6,6 +6,9 @@ pydantic
 beautifulsoup4
 lxml
 
+# Store review collection
+google-play-scraper
+
 # Research dashboard
 streamlit
 plotly
