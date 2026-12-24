@@ -6,8 +6,11 @@ pydantic
 beautifulsoup4
 lxml
 
-# Store review collection
+# Google Play review collection
 google-play-scraper
+
+# Gemini AI integration
+google-genai
 
 # Research dashboard
 streamlit
